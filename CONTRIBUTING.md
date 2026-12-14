@@ -1,8 +1,8 @@
 # Panduan Kontribusi
 
-Repo ini adalah repo tugas sekolah yang dikelola oleh pemilik. Fork dan pull request diterima, tetapi maintainer dapat menutup perubahan yang di luar scope tugas.
+Pemilik mengelola repo tugas sekolah ini. Fork dan pull request diterima, tetapi maintainer dapat menutup perubahan di luar lingkup tugas.
 
-- Jaga perubahan kecil dan sesuai scope.
+- Jaga perubahan tetap kecil dan sesuai lingkup tugasnya.
 - Jalankan langkah build atau test yang ada di repo sebelum membuat pull request.
 - Gunakan pesan commit yang jelas.
-- Jangan pernah meng-commit secrets atau credentials.
+- Jangan pernah memasukkan rahasia atau kredensial ke dalam commit.
